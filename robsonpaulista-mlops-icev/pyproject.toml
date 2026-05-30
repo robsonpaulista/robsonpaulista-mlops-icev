@@ -1,0 +1,18 @@
+[project]
+name = "robsonpaulista-mlops-icev"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi>=0.128.8",
+    "mlflow>=3.1.4",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.6.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.2",
+    "ruff>=0.15.15",
+]
